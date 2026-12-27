@@ -23,8 +23,8 @@
         if(/^https:\/\/t\.me\//i.test(href))goal='telegram_click';
         else if(/^mailto:/i.test(href))goal='email_click';
         else if(/automation-audit|Аудит|audit\//i.test(href))goal='audit_click';
-        else if(link.matches('[data-track="service"]')||/(ai-assistants|telegram-bots|parsers|integrations|business-automation|mvp-development|partners|dxf-automation)\//i.test(href))goal='service_click';
-        else if(/(case|cases|agro-grain-automation|realty-hunter)/i.test(href))goal='case_click';
+        else if(link.matches('[data-track="service"]')||/(ai-assistants|telegram-bots|parsers|integrations|business-automation|mvp-development|partners|dxf-automation|web-development|social-support)\/(?!entro)/i.test(href))goal='service_click';
+        else if(/(case|cases|agro-grain-automation|realty-hunter|entro)/i.test(href))goal='case_click';
         if(goal)ym(110968451,'reachGoal',goal,{url:location.href,target:href});
     });
 </script>

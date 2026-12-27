@@ -30,8 +30,36 @@
     @media(max-width:540px){body{font-size:16px}.wrap{width:min(100% - 28px,1120px)}.top{align-items:flex-start}.brand{max-width:190px}.hero{padding-bottom:64px}h1{font-size:43px}.lead{font-size:18px}.actions,.btn{width:100%}.cards,.steps{grid-template-columns:1fr}.card{min-height:0}.section-head h2,.conditions h2{font-size:36px}section{padding:65px 0}.apply-box{padding:22px}.foot{display:block}.foot span{display:block;margin-top:8px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=110968451','ym');
+
+    ym(110968451,'init',{ssr:true,webvisor:true,clickmap:true,referrer:document.referrer,url:location.href,accurateTrackBounce:true,trackLinks:true});
+
+    document.addEventListener('click',function(event){
+        var link=event.target.closest('a');
+        if(!link||typeof ym!=='function')return;
+        var href=link.getAttribute('href')||'';
+        var goal='';
+        if(/^https:\/\/t\.me\//i.test(href))goal='telegram_click';
+        else if(/^mailto:/i.test(href))goal='email_click';
+        else if(/automation-audit|Аудит|audit\//i.test(href))goal='audit_click';
+        else if(link.matches('[data-track="service"]')||/(ai-assistants|telegram-bots|parsers|integrations|business-automation|mvp-development|partners|dxf-automation|web-development|social-support)\/(?!entro)/i.test(href))goal='service_click';
+        else if(/(case|cases|agro-grain-automation|realty-hunter|entro)/i.test(href))goal='case_click';
+        if(goal)ym(110968451,'reachGoal',goal,{url:location.href,target:href});
+    });
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<!-- Yandex.Metrika counter --><noscript><div><img src="https://mc.yandex.ru/watch/110968451" style="position:absolute;left:-9999px" alt="" /></div></noscript><!-- /Yandex.Metrika counter -->
+
 <a class="skip" href="#content">Перейти к содержанию</a>
 <header class="wrap top"><a class="brand" href="../">Сергей Николаенко · разработчик</a><a class="back" href="../">Вернуться на основной сайт</a></header>
 <main id="content">
