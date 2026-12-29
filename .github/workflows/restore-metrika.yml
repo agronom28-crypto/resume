@@ -15,7 +15,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, pathlib
-          FILES = ["dxf-case.html", "ai-training.html", "index.html"]
+          FILES = ["dxf-case.html", "ai-training.html"]  # index.html and brief.html use nsv.js
           HEAD = r'''<!-- Yandex.Metrika counter -->
           <script type="text/javascript">
               (function(m,e,t,r,i,k,a){
