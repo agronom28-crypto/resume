@@ -411,30 +411,10 @@ footer { border-top: 1px solid var(--color-divider); padding-block: var(--space-
 <section id="contact-section">
 <div class="container contact-grid">
 <div class="contact-card reveal">
-<div id="form-view">
-<h3 style="font-size:var(--text-lg);margin-bottom:var(--space-2);font-family:var(--font-body);font-weight:700;">Оставьте заявку</h3>
-<p style="color:var(--color-text-muted);margin-bottom:var(--space-6);font-size:var(--text-sm);">Ответим и настроим тестовый доступ к боту в течение рабочего дня.</p>
-<form id="lead-form">
-<div class="field"><label for="name">Имя</label><input id="name" name="name" placeholder="Как к вам обращаться" required="" type="text"/></div>
-<div class="field"><label for="contact">Telegram или телефон</label><input id="contact" name="contact" placeholder="@username или +7 900 000 00 00" required="" type="text"/></div>
-<div class="field"><label for="role">Кто вы</label>
-<select id="role" name="role">
-<option>Риелтор / агентство</option>
-<option>Инвестор</option>
-<option>Ищу жильё для себя</option>
-<option>Другое</option>
-</select>
-</div>
-<div class="field"><label for="message">Комментарий (необязательно)</label><textarea id="message" name="message" placeholder="Какой город, тип сделки, что важно"></textarea></div>
-<div class="consent"><input id="consent" required="" type="checkbox"/><label for="consent">Согласен на обработку данных для связи по заявке</label></div>
-<button class="btn btn-primary submit-btn" type="submit">Отправить заявку</button>
-</form>
-</div>
-<div class="form-success" id="form-success">
-<svg fill="none" height="48" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="48"><circle cx="12" cy="12" r="10"></circle><path d="M8 12l3 3 5-6"></path></svg>
-<h3 style="font-family:var(--font-body);font-size:var(--text-lg);margin-bottom:var(--space-2);">Заявка принята</h3>
-<p style="color:var(--color-text-muted);font-size:var(--text-sm);">Мы свяжемся с вами в ближайшее время, чтобы настроить доступ к боту.</p>
-</div>
+<h3>Обсудить Realty Hunter</h3>
+<p>Напишите, в каком регионе и на каких площадках хотите отслеживать объявления.</p>
+<a class="btn btn-primary" href="https://t.me/nsv_01">Написать в Telegram</a>
+<a class="btn" href="mailto:rj2biz@mail.ru?subject=Realty%20Hunter">Написать на почту</a>
 </div>
 <div class="contact-info reveal">
 <span class="section-tag">Контакты</span>
@@ -470,12 +450,6 @@ footer { border-top: 1px solid var(--color-divider); padding-block: var(--space-
   const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:0.12});
   revealEls.forEach(el=>io.observe(el));
 
-  const form = document.getElementById('lead-form');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    document.getElementById('form-view').style.display = 'none';
-    document.getElementById('form-success').classList.add('active');
-  });
 })();
 </script>
 </body>
